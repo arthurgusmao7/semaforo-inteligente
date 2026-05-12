@@ -1,4 +1,4 @@
-Nome do projeto: Semáforo Inteligente 
+Nome do projeto: ViaSegura
 Nome do produtor: Arthur Gusmão
 Descrição: Projeto desenvolvido em linguagem C para simular um semáforo inteligente entre uma via principal e uma via secundária, controlando automaticamente os sinais de trânsito.
 Objetivo: Garantir a alternância correta dos sinais verde, amarelo e vermelho, impedindo que as duas vias fiquem abertas ao mesmo tempo e aumentando a segurança no trânsito.
